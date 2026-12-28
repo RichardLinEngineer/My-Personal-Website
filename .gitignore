@@ -1,4 +1,5 @@
-# LaTeX temporary files
+#Ignore
+#LaTeX temporary files
 *.aux
 *.fdb_latexmk
 *.fls
@@ -6,3 +7,9 @@
 *.out
 *.synctex.gz
 *.txt
+*.tex
+
+
+#Allow
+!Richard_Lin_Resume.tex
+!Richard_Lin_Resume_Template.tex
