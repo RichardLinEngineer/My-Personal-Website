@@ -8,6 +8,7 @@
 *.synctex.gz
 *.txt
 *.tex
+.vscode/
 
 
 #Allow
