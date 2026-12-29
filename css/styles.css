@@ -421,6 +421,65 @@ a[href^="tel"]:not(.action-btn) {
     box-shadow: 0 3px 10px rgba(0,0,0,0.08);
 }
 
+.error-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    padding: 60px 20px;
+}
+
+.error-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.error-content h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: #070d32;
+    margin: 0 0 15px;
+}
+
+.error-content img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+}
+
+.error-description {
+    font-size: 1.2rem;
+    color: #374151;
+    margin: 15px 0 20px;
+}
+
+.error-btn {
+    display: flex;
+    justify-content: center;
+}
+
+.return-home-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 28px;
+    background-color: #070d32;
+    color: #ffd54a;
+    text-decoration: none;
+    border-radius: 999px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.return-home-btn:hover {
+    background-color: #ffd54a;
+    color: #070d32;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
 @media (max-width: 768px){
     .navbar{
         padding: 0 1rem;
