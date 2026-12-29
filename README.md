@@ -4,7 +4,7 @@
 
 Personal portfolio showcasing my academic background, technical projects, and ways to connect — built from scratch as part of my journey into web development and frontend engineering.
 
-I'm a **Temple University Electrical & Computer Engineering undergraduate**, **IEEE Temple University President**, **IEEE-HKN Secretary**, and **Temple STEPS Ambassador**, interested in **AI, robotics, embedded systems, and sustainable energy**.
+I'm a **Temple University Electrical & Computer Engineering undergraduate**, **IEEE Temple University President**, **IEEE-HKN Vice President**, and **Temple STEPS Ambassador**, interested in **AI, robotics, embedded systems, and sustainable energy**.
 
 ## Features
 - **Home** — Introduction and biography
@@ -23,34 +23,42 @@ I'm a **Temple University Electrical & Computer Engineering undergraduate**, **I
 
 ## Project Structure
 ```
-richardlinengineer.github.io/
+richardlin05.github.io/
 ├── css/
-│   └── styles.css              # Global styles
+│   └── styles.css                                   # Global styles
 ├── images/
-│   ├── github.svg              # GitHub icon
-│   ├── line.jpg                # Line icon
-│   ├── linkedin.svg            # LinkedIn icon
-│   ├── logo.png                # Site logo
-│   ├── richardlin.jpg          # Profile photo
-│   └── wechat.jpg              # WeChat icon
+│   ├── github.svg                                   # GitHub icon
+│   ├── line.jpg                                     # Line icon
+│   ├── linkedin.svg                                 # LinkedIn icon
+│   ├── logo.png                                     # Site logo
+|   ├── rich_sleepy.png                              # 404 page image
+│   ├── richardlin.jpg                               # Profile photo
+│   └── wechat.jpg                                   # WeChat icon
 ├── js/
-│   ├── lang.json               # English/Chinese translation strings
-│   └── scripts.js              # Navbar, language toggle, mobile menu logic
+│   ├── lang.json                                    # English/Chinese translation strings
+│   └── scripts.js                                   # Navbar, language toggle, mobile menu logic
 ├── pages/
-│   ├── contact.html            # Contact page
-│   ├── projects.html           # Projects page
-│   └── resume.html             # Resume page
+│   ├── contact.html                                 # Contact page
+│   ├── projects.html                                # Projects page
+│   └── resume.html                                  # Resume page
 ├── partials/
-│   ├── nav.html                # Shared navbar loaded dynamically
-│   └── footer.html             # Shared footer loaded dynamically
+│   ├── nav.html                                     # Shared navbar loaded dynamically
+│   └── footer.html                                  # Shared footer loaded dynamically
 ├── resume/
-│   ├── Richard_Lin_Resume.pdf  # Downloadable resume
-│   └── Richard_Lin_Resume.tex  # LaTeX source
-├── .gitignore                  # Git ignored files
-├── LICENSE                     # MIT License
-├── README.md                   # Project documentation
-├── favicon.ico                 # Browser tab icon
-└── index.html                  # Entry point / homepage
+│   ├── template/
+│   │   ├── Richard_Lin_Resume_Template.pdf          # Resume template pdf
+│   │   └── Richard_Lin_Resume_Template.tex          # Resume template LaTeX source
+│   ├── Richard_Lin_AI_Robotics_Embedded_Resume.pdf  # AI, robotics, and embedded systems resume
+│   ├── Richard_Lin_Hardware_Resume.pdf              # Hardware engineering resume
+│   ├── Richard_Lin_Resume.pdf                       # General resume
+│   ├── Richard_Lin_Resume.tex                       # General resume LaTeX source
+│   └── Richard_Lin_Software_Resume.pdf              # Software engineering resume
+├── .gitignore                                       # Git ignored files
+├── 404.html                                         # Custom 404 error page
+├── LICENSE                                          # MIT License
+├── README.md                                        # Project documentation
+├── favicon.ico                                      # Browser tab icon
+└── index.html                                       # Entry point / homepage
 ```
 
 ## Getting Started
