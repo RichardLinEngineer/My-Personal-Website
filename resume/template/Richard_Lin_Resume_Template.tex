@@ -1,0 +1,165 @@
+% Richard Lin - Resume Template
+% Compile with: lualatex Richard_Lin_Resume_Template.tex
+
+\documentclass[11pt, letterpaper]{article}
+
+% ── Packages ────────────────────────────────────────────────────────────────
+\usepackage[margin=0.5in, top=0.5in, bottom=0.35in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage[sfdefault]{carlito}
+\setsansfont[
+    Ligatures      = {NoCommon, NoRequired, NoContextual},
+    UprightFont    = *-Regular,
+    ItalicFont     = *-Italic,
+    BoldFont       = *-Bold,
+    BoldItalicFont = *-BoldItalic
+]{Carlito}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=black,
+    linkcolor=black
+}
+
+\titleformat{\section}
+    {\normalfont\fontsize{12}{14}\selectfont\bfseries\uppercase}
+    {}{0em}{}
+    [\titlerule]
+\titlespacing{\section}{0pt}{4pt}{2pt}
+
+\setlist[itemize]{leftmargin=1.5em, topsep=0pt, itemsep=0pt, parsep=0pt}
+
+\pagestyle{empty}
+
+\setlength{\parskip}{0pt}
+\setlength{\parsep}{0pt}
+
+\newcommand{\roleentry}[4]{%
+    \noindent\textbf{#1} \hfill \textit{#2} \\
+    \textit{#3} \hfill \textit{#4}%
+    \vspace{0pt}
+}
+
+\newcommand{\projectentry}[2]{%
+    \noindent\textbf{#1} \hfill \textit{#2}%
+    \vspace{0pt}
+}
+
+\begin{document}
+
+% ── Header ─────
+\noindent
+\hbox to \textwidth{\hfil{\fontsize{22}{24}\selectfont\textbf{Your Name}}\hfil\makebox[0pt][r]{Work Authorization}}\\[-2pt]
+{\centering
+    City, State | 000-000-0000 |
+    \href{mailto:your.email@example.com}{your.email@example.com} \\[-1pt]
+    \href{https://github.com/yourusername}{github.com/yourusername} |
+    \href{https://example.com}{Personal Website} |
+    \href{https://linkedin.com/in/yourusername}{linkedin.com/in/yourusername}
+    \par}
+
+\vspace{-2pt}
+
+% ── Education ─────
+\section{Education}
+
+\roleentry{University Name}{City, State}%
+    {Degree and Major}{Expected Graduation: Month Year}
+
+\noindent \textbf{Minor:} TBD | \textbf{Certificate:} TBD | \textbf{GPA:} 0.00/4.00 | \textbf{Dean's List:} TBD \\
+\noindent \textbf{Honors \& Awards:} TBD \\
+\noindent \textbf{Courses:} TBD
+
+\vspace{2pt}
+
+% ── Professional Experience ─────
+\section{Professional Experience}
+
+\roleentry{Position TBD}{Dates TBD}%
+    {Organization TBD}{Location TBD}
+\begin{itemize}
+    \item TBD
+    \item TBD
+    \item TBD
+    \item TBD
+\end{itemize}
+
+\vspace{1pt}
+
+\roleentry{Position TBD}{Dates TBD}%
+    {Organization TBD}{Location TBD}
+\begin{itemize}
+    \item TBD
+    \item TBD
+    \item TBD
+\end{itemize}
+
+\vspace{2pt}
+
+% ── Projects ─────
+\section{Projects}
+
+\projectentry{Project Name 01 -- Course or Context TBD}{Dates TBD}
+\begin{itemize}
+    \item TBD
+    \item TBD
+    \item TBD
+    \item TBD
+\end{itemize}
+
+\vspace{1pt}
+
+\projectentry{Project Name 02 -- Course or Context TBD}{Dates TBD}
+\begin{itemize}
+    \item TBD
+    \item TBD
+\end{itemize}
+
+\vspace{1pt}
+
+\projectentry{Project Name 03 -- Course or Context TBD}{Dates TBD}
+\begin{itemize}
+    \item TBD
+    \item TBD
+\end{itemize}
+
+\vspace{1pt}
+
+\projectentry{Project Name 04 -- Course or Context TBD}{Dates TBD}
+\begin{itemize}
+    \item TBD
+\end{itemize}
+
+\vspace{2pt}
+
+% ── Leadership & Activities ─────
+\section{Leadership \& Activities}
+
+\roleentry{Position TBD}{Dates TBD}%
+    {Organization TBD}{Location TBD}
+\begin{itemize}
+    \item TBD
+    \item TBD
+    \item TBD
+\end{itemize}
+
+\vspace{1pt}
+
+\noindent \textbf{Additional Roles:} TBD
+
+\vspace{2pt}
+
+% ── Skills ─────
+\section{Skills}
+
+\noindent
+\textbf{Category 01:} TBD \\[1pt]
+\textbf{Category 02:} TBD \\[1pt]
+\textbf{Category 03:} TBD \\[1pt]
+\textbf{Category 04:} TBD
+
+\end{document}

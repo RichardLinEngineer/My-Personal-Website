@@ -1,5 +1,5 @@
 % Richard Lin – Resume LaTeX Template
-% Compile with: lualatex richard_lin_resume.tex
+% Compile with: lualatex Richard_Lin_Resume.tex
 
 \documentclass[11pt, letterpaper]{article}
 
@@ -51,11 +51,12 @@
 
 \begin{document}
 
+% ── Header ──────────────────────────────────────────────────────────────────
 \noindent
-\hbox to \textwidth{\hfil{\fontsize{20}{22}\selectfont\textbf{Richard Lin}}\hfil\makebox[0pt][r]{U.S. Citizen}}\\[-2pt]
+\hbox to \textwidth{\hfil{\fontsize{22}{24}\selectfont\textbf{Richard Lin}}\hfil\makebox[0pt][r]{U.S. Citizen}}\\[-2pt]
 {\centering
     Huntingdon Valley, PA | 215-403-4999 |
-    \href{mailto:richard.rich.lin@gmail.com}{richard.rich.lin@gmail.com} \\[-1pt]
+    \href{mailto:richardlin@temple.edu}{richardlin@temple.edu} \\[-1pt]
     \href{https://github.com/richardlin05}{github.com/richardlin05} |
     \href{https://richardlin05.github.io}{richardlin05.github.io} |
     \href{https://linkedin.com/in/richardlin05}{linkedin.com/in/richardlin05}
@@ -63,84 +64,109 @@
 
 \vspace{-2pt}
 
+% ── Education ───────────────────────────────────────────────────────────────
 \section{Education}
 
 \roleentry{Temple University}{Philadelphia, PA}%
-    {Bachelor of Science in Electrical and Computer Engineering}{Expected Graduation: May 2028} 
-
-\noindent Minor: Computer Science | Fundamentals of Physics Certificate | GPA: 3.88/4.00 | Dean's List: F24, S25, F25 \\
-\noindent \textbf{Courses:} Classical Control Systems, Signals \& Systems, Processor Systems, Engineering Computation IV (GPU Programming)
-\noindent \textbf{Honors \& Awards:} STEPS Scholarship (NSF-funded), Provost's Scholarship, IEEE SAC SumoBot, 3rd Place (2025)
+    {Bachelor of Science in Electrical and Computer Engineering}{Expected Graduation: May 2028}
+\noindent \textbf{Minor:} Computer Science | \textbf{Certificate:} Fundamentals of Physics | \textbf{GPA:} 3.77/4.00 | \textbf{Dean's List:} F24, S25, F25 \\
+\noindent \textbf{Honors \& Awards:} NSF STEPS Scholarship, Provost's Scholarship, IEEE-HKN, IEEE SAC SumoBot (3rd, 2025) \\
+\noindent \textbf{Courses:} Processor Systems, Data Structures \& Algorithms, Circuits I--II, GPU Programming, Signals \& Systems, Controls
 
 \vspace{2pt}
 
+% ── Professional Experience ─────────────────────────────────────────────────
 \section{Professional Experience}
 
 \roleentry{Undergraduate Research Assistant}{Oct 2025 -- Present}%
-    {Temple University -- Computer Fusion Lab (CFL)}{Philadelphia, PA}
+    {Temple University -- \href{https://cfl.temple.edu/}{Computer Fusion Lab (CFL)}}{Philadelphia, PA}
 
 \noindent \textit{Advisor: Dr. Li Bai}
 \begin{itemize}
-    \item Administered lab systems and website, handling upgrades, troubleshooting, security, and network reliability
-    \item Built a Python multi-agent system with TechOWL to help people with disabilities find the top 3 assistive devices from natural-language requests, using RAG and LLM reranking on a daily-synced catalog of 400+ devices scraped from NATADS
-    \item Trained an ACT model with LeRobot for assistive robotic-arm pickup and handover; implemented ROS-based C++ motion control and integrated STT/TTS for Mini Pupper and the ROBOTIS OP3 humanoid
+    \item Serve as System Administrator for 5--10 systems, managing SSH, networking, security, upgrades, and the lab website
+    \item Built a Python multi-agent backend with TechOWL to help people with disabilities find the top 3 assistive devices from 400+ NATADS items updated via daily web scraping, using Gemini embeddings, RAG, constraint filtering, and LLM reranking
+    \item Built noise cancellation, STT/TTS, and ROS/C++ control (Mini Pupper, ROBOTIS OP3); trained ACT model on SO-Arm101
 \end{itemize}
 
 \vspace{1pt}
 \roleentry{Undergraduate Teaching Assistant}{Aug 2025 -- Present}%
     {Temple University}{Philadelphia, PA}
 \begin{itemize}
-    \item Assist faculty across three engineering courses with instruction, in class activities, and grading; hold office hours
-    \item \textbf{Intro to Engineering:} Guide students in embedded Python and circuit design for Micro:bit incubators; help debug code and wiring, test components (e.g., LEDs, relays, TMP36), and refine temperature control and accessible feedback
-    \item \textbf{Engineering Problem Solving:} Help students with Excel and Python (NumPy, Matplotlib) and a wind turbine installation project analyzing TMY weather data (8,760 hours) to compare energy output and breakeven across turbine heights
+    \item \textbf{Introduction to Engineering:} Guide the Micro:bit incubator project: embedded Python, wiring, LEDs, relays, and TMP36
+    \item \textbf{Engineering Problem Solving:} Teach Python, NumPy, Matplotlib, and Excel for wind turbine economic feasibility analysis
     \item \textbf{Engineering Computation I:} Teach Linux/Bash, C/C++/Python, time complexity, data structures, and memory management
 \end{itemize}
 
-\vspace{1pt}
-\roleentry{STEPS Ambassador}{Sep 2024 -- Present}%
-    {Temple University -- Sustainable Temple Energy and Power Scholars (STEPS)}{Philadelphia, PA}
-\begin{itemize}
-    \item Mentored STEPS underclassmen, and led renewable-energy STEM demos during high school tours and open house
-\end{itemize}
-
 \vspace{2pt}
 
+% ── Projects ────────────────────────────────────────────────────────────────
 \section{Projects}
+
+\projectentry{Multi-GPU Image Processing -- ECE 4822: Engineering Computation IV}{Nov 2026 -- Dec 2026}
+
+\noindent{\small\textit{Benchmark, Code \& Paper:} \href{https://isip.piconepress.com/courses/temple/ece_4822/resources/benchmarks/image_processing/2026_01_fall/}{isip.piconepress.com/courses/temple/ece\_4822/resources/benchmarks/image\_processing/2026\_01\_fall/}}
+\begin{itemize}
+    \item Ranked 1st of 9 students with the only sub-3-second result (2.95 s/image), cutting the 2025 best time by 40.76\%
+    \item Developed a NumPy/SciPy CPU reference for log-magnitude spectral histograms with $7\times7$ Gaussian filtering and 2D FFT
+    \item Scaled PyTorch from one to four NVIDIA A40s with separable filtering and RFFT: 204.11x speedup over CPU on 10 images
+    \item Built a shared-memory producer-consumer pipeline with GPU load balancing (3,505 images/468.5M windows, $<$3 hours)
+\end{itemize}
+
+\vspace{1pt}
 
 \projectentry{Musical Light Show -- ECE 2352: Circuits and Electronics II}{Apr 2026 -- May 2026}
 \begin{itemize}
-    \item Designed and built an analog audio processing system that combines left/right audio channels and separates high and low frequency signals to drive two audio-reactive LEDs
-    \item Implemented two op-amp stages for summing and volume/gain control (13--100\%) using a feedback potentiometer, 219 Hz high/low-pass RC filters, peak detectors, and BJT LED drivers current limited to 30 mA
-    \item Calculated component values using Ohm's Law and KVL; verified Multisim (SPICE) and hardware within 1\% of calculations
+    \item Built a circuit combining stereo audio to drive separate LEDs for low and high frequencies using 219 Hz RC filters
+    \item Designed two op-amp stages (summing, 13--100\% gain via potentiometer), peak detectors, and 30 mA BJT LED drivers
+    \item Simulated in Multisim (SPICE) and tested with an oscilloscope and multimeter; LED currents within 1\% of calculations
 \end{itemize}
 
 \vspace{1pt}
-\projectentry{Detective Conan AI Glasses (Childhood Dream Project) -- In Progress}{Aug 2026 -- Present}
+
+\projectentry{Self-Balancing Segway System -- ECE 3412: Classical Control Systems}{Nov 2026 -- Dec 2026}
+\begin{itemize}
+    \item Modeled as an inverted pendulum, checked stability (Routh-Hurwitz), compared P/PI/PD/PID, designed PD via root locus
+    \item MATLAB PD simulation (10$^\circ$ tilt): 1.06s settling, 4.33\% overshoot (targets: {\small$\leq$}\,2s, {\small$\leq$}\,10\%), near-zero steady-state error
+\end{itemize}
+
+\vspace{1pt}
+
+\projectentry{Ultrasonic Proximity Control System -- ECE 3612: Processor Systems}{Nov 2026 -- Dec 2026}
+\begin{itemize}
+    \item Programmed an ATmega324PB in C to measure distance and set LED blink rate and servo direction across three ranges
+\end{itemize}
+
+\vspace{1pt}
+\projectentry{ECG Signal Processing -- ECE 3516: Signals and Systems}{Nov 2026 -- Dec 2026}
+\begin{itemize}
+    \item Designed pole-zero filters in MATLAB to denoise ECG signals and detected 36 R-peaks to estimate heart rate (0.44\% error)
+\end{itemize}
 
 \vspace{2pt}
 
-\section{Clubs \& Leadership}
+% ── Leadership & Activities ─────────────────────────────────────────────────
+\section{Leadership \& Activities}
 
 \roleentry{President}{Sep 2024 -- Present}%
-    {Institute of Electrical and Electronics Engineers (IEEE) -- Temple University}{Philadelphia, PA}
+    {\href{https://ieeetemple.github.io/}{Institute of Electrical and Electronics Engineers (IEEE)} -- Temple University}{Philadelphia, PA}
 \begin{itemize}
-    \item Led 14-member IEEE executive board in planning outreach programs, technical workshops, and industry networking events, while coordinating with four affiliated chapters and societies (WIE, PES, EMBS, HKN)
-    \item Expanded IEEE to weekly workshops and major events, boosting turnout from 10 to 20–30+ and SAC participation by 50\%
-    \item Founded the first annual multi-university hardware hackathon with Drexel and UPenn IEEE branches
+    \item Lead a 14-member board in planning events and overseeing four affiliated chapters and societies (WIE, PES, EMBS, HKN)
+    \item Grew workshops and events to weekly, attendance 10 to 20--30; co-founded Iron Circuits hackathon with Drexel, UPenn
 \end{itemize}
 
 \vspace{1pt}
-\roleentry{Vice President}{Jun 2026 -- Present}%
-    {Eta Kappa Nu (IEEE-HKN), Iota Sigma Chapter -- Temple University}{Philadelphia, PA}
+
+\noindent \textbf{Additional Roles:} IEEE-HKN (Vice President), College of Engineering Alumni Association (Student Representative)
 
 \vspace{2pt}
 
+% ── Skills ──────────────────────────────────────────────────────────────────
 \section{Skills}
 
 \noindent
-\textbf{Programming:} Python, C, C++, Java, MATLAB, Bash, SystemVerilog, JavaScript, HTML/CSS, CUDA, AVR Assembly \\[1pt]
-\textbf{AI \& Robotics:} PyTorch, LLM Integration, RAG, Multi-agent Systems, LeRobot (ACT), OpenCV, ROS, STT/TTS Integration \\[1pt]
-\textbf{Hardware \& Tools:} Git/GitHub, Linux, Raspberry Pi, Arduino, FPGA, MultiSim, Soldering, Multimeter, Oscilloscope, Simulink\\[1pt]
-\textbf{Languages:} English, Mandarin Chinese, Fuzhounese, Spanish
+\textbf{Software:} Python, C/C++, Java, MATLAB, Bash, JavaScript, HTML/CSS, AVR Assembly, CUDA, OOP, Data Analysis, Linux, Git \\[1pt]
+\textbf{AI \& Robotics:} PyTorch, Machine Learning, RAG, LLMs, Multi-Agent Systems, Hugging Face (LeRobot), ACT, ROS, STT/TTS \\[1pt]
+\textbf{Embedded \& FPGA:} Embedded C, AVR, SystemVerilog, RTL, FSMs, Raspberry Pi, Arduino, GPIO, Timers, Interrupts, PWM, I2C \\[1pt]
+\textbf{Circuits \& Hardware:} Circuit Design, DSP, Controls, Op-Amps, Transistors, Soldering, Oscilloscopes, Multimeters, Multisim
 
 \end{document}
